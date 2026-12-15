@@ -1,0 +1,2 @@
+0 Hello i am karan this is my sign langauge detection
+1 Okay i will working on this project

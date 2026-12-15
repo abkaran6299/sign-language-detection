@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Language Detection</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>Sign Language Detection</h1>
+    <p class="subtitle">Two-Way Sign Language & Voice Translator</p>
+
+    <!-- Part 1: Sign-to-Voice -->
+    <div class="controls">
+      <button id="start-btn" onclick="startApp()">Start Camera</button>
+      <button id="stop-btn" onclick="stopApp()" disabled>Stop Camera</button>
+    </div>
+
+    <div id="webcam-container"></div>
+
+    <div class="result-box">
+      <span class="label">Detected Sign:</span>
+      <div id="output">Waiting for camera...</div>
+    </div>
+
+    <!-- Part 2: Voice-to-Sign -->
+    <div class="result-box" style="margin-top: 16px;">
+      <span class="label">Voice to Sign:</span>
+      <div style="margin-top: 10px;">
+        <button id="mic-btn" onclick="startVoiceToSign()" style="background: #38bdf8; color: #0f172a;">
+          🎤 Speak "Hello" or "Okay"
+        </button>
+      </div>
+      <div id="spoken-word" style="margin-top: 10px; font-size: 16px; color: #cbd5e1;">
+        Press mic and speak...
+      </div>
+      <img
+        id="sign-image"
+        src=""
+        alt="Sign Preview"
+        style="display: none; width: 180px; height: 180px; object-fit: cover; margin: 12px auto 0; border-radius: 10px; border: 2px solid #38bdf8;"
+      />
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
